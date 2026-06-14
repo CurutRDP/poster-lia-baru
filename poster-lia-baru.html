@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Poster A2 - Konsep Pengembangan Kawasan</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Helvetica Neue', Arial, sans-serif; }
+        body { background-color: #f0f2f5; padding: 20px; display: flex; justify-content: center; }
+        
+        /* Simulasi Proporsi Kertas A2 Vertikal */
+        .poster-canvas {
+            width: 594px;
+            height: 841px;
+            background: #f8f9fa;
+            box-shadow: 0 0 20px rgba(0,0,0,0.15);
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        /* Header Style */
+        header {
+            border-bottom: 3px solid #27AE60;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .title-block h1 { font-size: 16px; color: #2C3E50; text-transform: uppercase; letter-spacing: 0.5px; }
+        .title-block h2 { font-size: 11px; color: #27AE60; margin-top: 2px; font-weight: 600; }
+        .identity-block { text-align: right; font-size: 8px; color: #7f8c8d; line-height: 1.3; }
+
+        /* Main Content Layout (3 Kolom) */
+        .main-content { display: flex; flex: 1; gap: 15px; margin-bottom: 15px; }
+        .col { flex: 1; display: flex; flex-direction: column; gap: 15px; }
+        .col-center { flex: 1.2; } /* Kolom tengah sedikit lebih lebar untuk Site Plan */
+
+        /* Card/Section Style */
+        section { background: #ffffff; border: 1px solid #e1e8ed; padding: 10px; border-radius: 4px; }
+        section h3 { font-size: 10px; color: #2C3E50; border-left: 3px solid #27AE60; padding-left: 5px; margin-bottom: 8px; text-transform: uppercase; }
+        p, li { font-size: 8px; color: #34495e; line-height: 1.4; }
+        ul { margin-left: 12px; }
+
+        /* Visi Box */
+        .visi-box { background: #ebf5fb; border-left: 3px solid #2980b9; padding: 6px; margin-top: 5px; }
+        .visi-box p { font-style: italic; color: #2c3e50; font-size: 8px; }
+
+        /* Table Style */
+        table { width: 100%; border-collapse: collapse; margin-top: 5px; font-size: 7px; }
+        th, td { border: 1px solid #dcdde1; padding: 4px; text-align: left; }
+        th { background: #2C3E50; color: #ffffff; }
+
+        /* Placeholder untuk Gambar Teknis */
+        .image-placeholder {
+            background: #dfe4ea;
+            border: 2px dashed #a4b0be;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #747d8c;
+            font-size: 8px;
+            font-weight: bold;
+            padding: 10px;
+        }
+        .siteplan-box { height: 260px; margin-top: 5px; }
+        .sketsa-box { height: 140px; margin-top: 5px; }
+        .diagram-box { height: 50px; margin-top: 3px; }
+
+        /* Footer Style */
+        footer {
+            border-top: 1px solid #dcdde1;
+            padding-top: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            font-size: 7px;
+            color: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="poster-canvas">
+        <!-- HEADER -->
+        <header>
+            <div class="title-block">
+                <h1>Konsep Pengembangan Kawasan Koridor</h1>
+                <h2>The Green Spine: Pendekatan Responsive Environments pada Koridor Komersial</h2>
+            </div>
+            <div class="identity-block">
+                <strong>PWK 2308 - Perancangan Kota</strong><br>
+                Dosen: Ida Hamida, S.T., M.T.<br>
+                Prodi Perencanaan Wilayah Kota - ITSB<br>
+                Juni 2026
+            </div>
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <div class="main-content">
+            
+            <!-- KOLOM KIRI: STRATEGI & PROGRAM -->
+            <div class="col">
+                <section>
+                    <h3>1. Visi, Misi & Tema</h3>
+                    <p>Mengintegrasikan fungsi komersial koridor dengan ruang publik yang inklusif melalui simpul hijau makro.</p>
+                    <div class="visi-box">
+                        <p>"Menjadi koridor utama yang produktif, inklusif, dan tangguh melalui infrastruktur hijau terpadu."</p>
+                    </div>
+                </section>
+
+                <section>
+                    <h3>2. Program Kegiatan</h3>
+                    <table>
+                        <tr>
+                            <th>Komponen</th>
+                            <th>Jenis Kegiatan</th>
+                            <th>Standar / Kriteria</th>
+                        </tr>
+                        <tr>
+                            <td><strong>Inti</strong></td>
+                            <td>Perdagangan, Jasa, Mixed-use</td>
+                            <td>KDB maks 60%, KLB 3-4</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Penunjang</strong></td>
+                            <td>Pedestrian Mall, Kuliner, Taman Saku</td>
+                            <td>Lebar jalur pedestrian min 3m</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Pendukung</strong></td>
+                            <td>Parkir Komunal, Halte, Utilitas</td>
+                            <td>1 SRP / 60 m² luas retail</td>
+                        </tr>
+                    </table>
+                </section>
+
+                <section>
+                    <h3>3. Sintesis Analisis Tapak</h3>
+                    <p>Arahan didasarkan pada kompilasi persoalan sirkulasi koridor dan keterbatasan limitasi fisik lingkungan:</p>
+                    <ul style="margin-top: 5px;">
+                        <li>Konsolidasi akses masuk persil untuk mereduksi titik konflik lalu lintas.</li>
+                        <li>Pemanfaatan sistem tata air alami sebagai elemen drainase ramah lingkungan (SUDS).</li>
+                    </ul>
+                </section>
+            </div>
+
+            <!-- KOLOM TENGAH: PRODUK UTAMA -->
+            <div class="col col-center">
+                <section style="flex: 1; display: flex; flex-direction: column;">
+                    <h3>4. Rencana Tapak (Site Plan) - Skala 1:500</h3>
+                    <div class="image-placeholder siteplan-box" style="flex: 1;">
+                        [ INPUT GAMBAR SITE PLAN 1:500 KAMU DI SINI ]<br>
+                        (Menampilkan tata massa bangunan, pola lantai pedestrian, sirkulasi jalan, dan RTH)
+                    </div>
+                </section>
+
+                <section>
+                    <h3>5. Sketsa Suasana Koridor</h3>
+                    <div class="image-placeholder sketsa-box">
+                        [ INPUT GAMBAR PERSPEKTIF / HUMAN EYE VIEW DI SINI ]<br>
+                        (Visualisasi aktivitas ruang komunal pedesrian dan interaksi sosial)
+                    </div>
+                </section>
+            </div>
+
+            <!-- KOLOM KANAN: ELEMEN PERANCANGAN (NTS) -->
+            <div class="col">
+                <section style="flex: 1; display: flex; flex-direction: column; gap: 8px;">
+                    <h3>6. Prinsip Elemen Desain (NTS)</h3>
+                    
+                    <div>
+                        <p><strong>A. Konsep Zonasi</strong></p>
+                        <div class="image-placeholder diagram-box">[Diagram Blok Peruntukan Lahan]</div>
+                    </div>
+
+                    <div>
+                        <p><strong>B. Konsep Sirkulasi & Parkir</strong></p>
+                        <div class="image-placeholder diagram-box">[Diagram Pola Pergerakan Loop]</div>
+                    </div>
+
+                    <div>
+                        <p><strong>C. Konsep Tata Massa Bangunan</strong></p>
+                        <div class="image-placeholder diagram-box">[Diagram Pola Massa Koridor]</div>
+                    </div>
+
+                    <div>
+                        <p><strong>D. Konsep Vegetasi Tapak</strong></p>
+                        <div class="image-placeholder diagram-box">[Diagram Elemen Peneduh & Buffer]</div>
+                    </div>
+
+                    <div>
+                        <p><strong>E. Signage & Street Furniture</strong></p>
+                        <div class="image-placeholder diagram-box">[Diagram Peletakan Wayfinding & Amenitas]</div>
+                    </div>
+                </section>
+            </div>
+
+        </div>
+
+        <!-- FOOTER -->
+        <footer>
+            <div>
+                <strong>Referensi Literatur:</strong><br>
+                1. Alcock et al. (1985) - Responsive Environments | 2. Kevin Lynch (1960) - Image of the City | 3. W.H. Whyte (1980) - Social Life of Small Urban Spaces
+            </div>
+            <div style="text-align: right;">
+                Skala Batang: _____________________ <br>
+                Arah Utara: [▲] | Format Kertas: A2 Pasca Cetak
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
